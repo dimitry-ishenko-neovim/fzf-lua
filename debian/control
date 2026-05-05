@@ -1,0 +1,24 @@
+Source: fzf-lua
+Section: editors
+Priority: optional
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-vim-addon,
+Standards-Version: 4.7.2
+Homepage: https://github.com/ibhagwan/fzf-lua
+Vcs-Browser: https://github.com/dimitry-ishenko-neovim/fzf-lua
+Vcs-Git: https://github.com/dimitry-ishenko-neovim/fzf-lua.git
+
+Package: neovim-fzf-lua
+Architecture: any
+Depends:
+ ${misc:Depends},
+ ${vim-addon:Depends},
+ neovim (>= 0.9),
+ fzf (>> 0.36),
+Recommends:
+ neovim-web-devicons,
+Description: Improved fzf.vim written in Lua
+ <Insert long description, indented with spaces.>

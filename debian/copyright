@@ -1,0 +1,31 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Source: https://github.com/ibhagwan/fzf-lua
+Upstream-Name: fzf-lua
+
+Files: *
+Copyright: 2021, iBhagwan
+License: Expat
+
+Files: lua/fzf-lua/class.lua
+Copyright: 2014, rxi
+License: Expat
+
+Files: lua/fzf-lua/lib/base64.lua
+Copyright: 2018, Ilya Kolbin <iskolbin@gmail.com>
+License: Expat
+
+Files: lua/fzf-lua/lib/copcall.lua
+Copyright: 2005, Kepler Project
+License: Expat
+
+Files: lua/fzf-lua/lib/serpent.lua
+Copyright: 2012-2018, Paul Kulchenko
+License: Expat
+
+Files: lua/fzf-lua/lib/utf8.lua
+Copyright: 2006-2007, Kyle Smith
+License: BSD-3-clause
+
+Files: debian/*
+Copyright: 2026, Dimitry Ishenko <dimitry.ishenko@gmail.com>
+License: GPL-2+
