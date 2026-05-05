@@ -21,4 +21,3 @@ Depends:
 Recommends:
  neovim-web-devicons,
 Description: Improved fzf.vim written in Lua
- <Insert long description, indented with spaces.>
