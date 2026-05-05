@@ -1,5 +1,7 @@
-fzf-lua (0.0-2640-gcf4c-1) UNRELEASED; urgency=medium
+fzf-lua (0.0-2640-gcf4c-1) unstable; urgency=medium
 
+  * Add debian-release workflow
+  * Add Debian packaging
   * Initial release.
 
- -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Tue, 05 May 2026 12:46:05 -0400
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Tue, 05 May 2026 13:40:40 -0400
